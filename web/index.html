@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HyTech AI Platform · 控制台</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛</text></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- 登录层 -->
+  <div id="login" class="login-overlay hidden">
+    <form id="login-form" class="login-card">
+      <div class="login-logo">🏛</div>
+      <h1>HyTech AI Platform</h1>
+      <p class="muted">企业级 AI 能力底座 · 控制台</p>
+      <input id="login-username" placeholder="用户名（admin / dev / viewer）" autocomplete="username">
+      <input id="login-password" type="password" placeholder="密码（admin123 / dev123 / viewer123）" autocomplete="current-password">
+      <button type="submit" class="btn primary block">登 录</button>
+      <p id="login-error" class="error-text"></p>
+    </form>
+  </div>
+
+  <!-- 主布局 -->
+  <div id="app" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-logo">🏛</span>
+        <div>
+          <div class="brand-name">HyTech AI Platform</div>
+          <div class="brand-sub" id="region-badge">—</div>
+        </div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="sidebar-foot">
+        <div id="conn-state" class="conn"></div>
+        <div class="muted small" id="user-info"></div>
+        <button id="logout-btn" class="btn ghost small block">退出登录</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">总览</h2>
+          <div class="muted small" id="page-sub"></div>
+        </div>
+        <div class="topbar-right">
+          <span id="degradation-banner" class="banner hidden"></span>
+          <span id="clock" class="muted small tabular"></span>
+        </div>
+      </header>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

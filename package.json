@@ -1,0 +1,16 @@
+{
+  "name": "hytech-ai-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "企业级 AI Platform 基座 — Agent Runtime / 模型网关 / 稳定性治理 / 灰度发布 演示实现（零第三方依赖）",
+  "main": "server/src/index.js",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "dev": "node server/src/index.js --load",
+    "demo": "bash scripts/demo.sh"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "UNLICENSED"
+}

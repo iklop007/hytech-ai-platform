@@ -1,0 +1,11 @@
+# 运行时产物（不入库）
+data/
+
+# 编译产物
+legacy-system/build/
+
+# 工具与系统
+.claude/
+.DS_Store
+node_modules/
+*.log
